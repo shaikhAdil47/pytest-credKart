@@ -1674,3 +1674,1015 @@ ds on test_Credkart_URL_001
 2026-12-27 10:06:43,860 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login pass
 2026-12-27 10:06:43,860 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is completed
 2026-12-27 10:06:43,860 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is completed
+2026-12-27 18:40:38,396 - WARNING - _process_logs - 30 - Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2026-12-27 18:40:38,396 - WARNING - _process_logs - 30 - Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2026-12-27 18:40:41,990 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is started
+2026-12-27 18:40:41,990 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is started
+2026-12-27 18:40:44,458 - INFO - test_Credkart_Registration_003 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_Registration_003 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x00000154288EE650>>
+2026-12-27 18:40:44,458 - INFO - test_Credkart_Registration_003 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_Registration_003 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x00000154288EE650>>
+2026-12-27 18:40:44,501 - INFO - test_Credkart_Registration_003 - 20 - Enetring name:Cynthia Potts
+2026-12-27 18:40:44,501 - INFO - test_Credkart_Registration_003 - 20 - Enetring name:Cynthia Potts
+2026-12-27 18:40:45,306 - INFO - test_Credkart_Registration_003 - 20 - Entering Email:zmontoya@example.net
+2026-12-27 18:40:45,306 - INFO - test_Credkart_Registration_003 - 20 - Entering Email:zmontoya@example.net
+2026-12-27 18:40:45,307 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:40:45,307 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:40:45,602 - INFO - test_Credkart_Registration_003 - 20 - Entering password
+2026-12-27 18:40:45,602 - INFO - test_Credkart_Registration_003 - 20 - Entering password
+2026-12-27 18:40:45,774 - INFO - test_Credkart_Registration_003 - 20 - Entering confirm password
+2026-12-27 18:40:45,774 - INFO - test_Credkart_Registration_003 - 20 - Entering confirm password
+2026-12-27 18:40:45,903 - INFO - test_Credkart_Registration_003 - 20 - click on register button
+2026-12-27 18:40:45,903 - INFO - test_Credkart_Registration_003 - 20 - click on register button
+2026-12-27 18:40:47,437 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001A15D79F6F0>>
+2026-12-27 18:40:47,437 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001A15D79F6F0>>
+2026-12-27 18:40:47,437 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:40:47,437 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:40:47,951 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:40:47,951 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:40:48,107 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:40:48,107 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:40:50,026 - WARNING - _process_logs - 30 - Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2026-12-27 18:40:50,026 - WARNING - _process_logs - 30 - Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2026-12-27 18:40:50,625 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:40:50,625 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:40:51,498 - INFO - test_Credkart_URL_001 - 20 - TestCase test_CredKart_URL_001 is started
+2026-12-27 18:40:51,498 - INFO - test_Credkart_URL_001 - 20 - TestCase test_CredKart_URL_001 is started
+2026-12-27 18:40:51,646 - INFO - test_Credkart_Registration_003 - 20 - Checking registration status
+2026-12-27 18:40:51,646 - INFO - test_Credkart_Registration_003 - 20 - Checking registration status
+2026-12-27 18:40:51,750 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:40:51,750 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:40:52,164 - INFO - test_Credkart_Registration_003 - 20 - registration pass
+2026-12-27 18:40:52,164 - INFO - test_Credkart_Registration_003 - 20 - registration pass
+2026-12-27 18:40:52,165 - INFO - test_Credkart_Registration_003 - 20 - Click on menu button
+2026-12-27 18:40:52,165 - INFO - test_Credkart_Registration_003 - 20 - Click on menu button
+2026-12-27 18:40:53,698 - INFO - test_Credkart_Registration_003 - 20 - Click on logout button
+2026-12-27 18:40:53,698 - INFO - test_Credkart_Registration_003 - 20 - Click on logout button
+2026-12-27 18:40:55,821 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000015FF8E3E490>>
+2026-12-27 18:40:55,821 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000015FF8E3E490>>
+2026-12-27 18:40:55,821 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:40:55,821 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:40:55,840 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is started
+2026-12-27 18:40:55,840 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is started
+2026-12-27 18:40:55,932 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:40:55,932 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:40:56,439 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:40:56,439 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:40:56,440 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:40:56,440 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:40:57,657 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:40:57,657 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:40:57,658 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:40:57,658 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:40:57,838 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:40:57,838 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:41:00,760 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:41:00,760 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:41:01,267 - INFO - test_Credkart_Registration_003 - 20 - Taking screenshot for registration pass
+2026-12-27 18:41:01,267 - INFO - test_Credkart_Registration_003 - 20 - Taking screenshot for registration pass
+2026-12-27 18:41:01,570 - INFO - test_Credkart_URL_001 - 20 - Opening Browser landing on:https://automation.credence.in
+2026-12-27 18:41:01,570 - INFO - test_Credkart_URL_001 - 20 - Opening Browser landing on:https://automation.credence.in
+2026-12-27 18:41:01,572 - INFO - test_Credkart_URL_001 - 20 - Checking page title
+2026-12-27 18:41:01,572 - INFO - test_Credkart_URL_001 - 20 - Checking page title
+2026-12-27 18:41:02,163 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is pass
+2026-12-27 18:41:02,163 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is pass
+2026-12-27 18:41:02,164 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is completed
+2026-12-27 18:41:02,164 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is completed
+2026-12-27 18:41:02,539 - INFO - test_Credkart_URL_001 - 20 - page title is correct and landed on correct url --> https://automation.credence.in
+2026-12-27 18:41:02,539 - INFO - test_Credkart_URL_001 - 20 - page title is correct and landed on correct url --> https://automation.credence.in
+2026-12-27 18:41:02,540 - INFO - test_Credkart_URL_001 - 20 - Taking screenshots
+2026-12-27 18:41:02,540 - INFO - test_Credkart_URL_001 - 20 - Taking screenshots
+2026-12-27 18:41:02,872 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000021DB8422C30>>
+2026-12-27 18:41:02,872 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000021DB8422C30>>
+2026-12-27 18:41:14,975 - WARNING - urlopen - 30 - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60965): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/670ed14385dfb66ee1b5789279d8e0d0
+2026-12-27 18:41:14,975 - WARNING - urlopen - 30 - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60965): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/670ed14385dfb66ee1b5789279d8e0d0
+2026-12-27 18:52:45,300 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing an object at line 17 column 12. Using empty metadata
+2026-12-27 18:52:45,300 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing an object at line 17 column 12. Using empty metadata
+2026-12-27 18:52:47,815 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:52:47,815 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:52:50,827 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x00000118433995B0>>
+2026-12-27 18:52:50,827 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x00000118433995B0>>
+2026-12-27 18:52:50,827 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:52:50,827 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:52:51,055 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:52:51,055 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:52:51,194 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:52:51,194 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:52:53,308 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:52:53,308 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:52:58,363 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:52:58,363 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:52:58,364 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:52:58,364 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:52:58,676 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:52:58,676 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:52:58,676 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:52:58,676 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:53:13,104 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a list at line 12 column 0. Using empty metadata
+2026-12-27 18:53:13,104 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a list at line 12 column 0. Using empty metadata
+2026-12-27 18:53:14,432 - INFO - test_Credkart_URL_001 - 20 - TestCase test_CredKart_URL_001 is started
+2026-12-27 18:53:14,432 - INFO - test_Credkart_URL_001 - 20 - TestCase test_CredKart_URL_001 is started
+2026-12-27 18:53:17,941 - INFO - test_Credkart_URL_001 - 20 - Opening Browser landing on:https://automation.credence.in
+2026-12-27 18:53:17,941 - INFO - test_Credkart_URL_001 - 20 - Opening Browser landing on:https://automation.credence.in
+2026-12-27 18:53:17,942 - INFO - test_Credkart_URL_001 - 20 - Checking page title
+2026-12-27 18:53:17,942 - INFO - test_Credkart_URL_001 - 20 - Checking page title
+2026-12-27 18:53:18,005 - INFO - test_Credkart_URL_001 - 20 - page title is correct and landed on correct url --> https://automation.credence.in
+2026-12-27 18:53:18,005 - INFO - test_Credkart_URL_001 - 20 - page title is correct and landed on correct url --> https://automation.credence.in
+2026-12-27 18:53:18,006 - INFO - test_Credkart_URL_001 - 20 - Taking screenshots
+2026-12-27 18:53:18,006 - INFO - test_Credkart_URL_001 - 20 - Taking screenshots
+2026-12-27 18:53:18,365 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is started
+2026-12-27 18:53:18,365 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is started
+2026-12-27 18:53:18,915 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a string at line 18 column 14. Using empty metadata
+2026-12-27 18:53:18,915 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a string at line 18 column 14. Using empty metadata
+2026-12-27 18:53:19,035 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is pass
+2026-12-27 18:53:19,035 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is pass
+2026-12-27 18:53:19,036 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is completed
+2026-12-27 18:53:19,036 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is completed
+2026-12-27 18:53:20,508 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:53:20,508 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:53:21,970 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a value at line 22 column 19. Using empty metadata
+2026-12-27 18:53:21,970 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a value at line 22 column 19. Using empty metadata
+2026-12-27 18:53:22,436 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000002EC9F76B390>>
+2026-12-27 18:53:22,436 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000002EC9F76B390>>
+2026-12-27 18:53:22,437 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:53:22,437 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:53:23,289 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:53:23,289 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:53:23,897 - INFO - test_Credkart_Registration_003 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_Registration_003 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x0000012B16F942B0>>
+2026-12-27 18:53:23,897 - INFO - test_Credkart_Registration_003 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_Registration_003 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x0000012B16F942B0>>
+2026-12-27 18:53:23,995 - INFO - test_Credkart_Registration_003 - 20 - Enetring name:Nathan Rodriguez
+2026-12-27 18:53:23,995 - INFO - test_Credkart_Registration_003 - 20 - Enetring name:Nathan Rodriguez
+2026-12-27 18:53:24,192 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is started
+2026-12-27 18:53:24,192 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is started
+2026-12-27 18:53:24,529 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:53:24,529 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:53:24,791 - INFO - test_Credkart_Registration_003 - 20 - Entering Email:hartjames@example.net
+2026-12-27 18:53:24,791 - INFO - test_Credkart_Registration_003 - 20 - Entering Email:hartjames@example.net
+2026-12-27 18:53:25,390 - INFO - test_Credkart_Registration_003 - 20 - Entering password
+2026-12-27 18:53:25,390 - INFO - test_Credkart_Registration_003 - 20 - Entering password
+2026-12-27 18:53:26,336 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001AE25BE5130>>
+2026-12-27 18:53:26,336 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001AE25BE5130>>
+2026-12-27 18:53:26,804 - INFO - test_Credkart_Registration_003 - 20 - Entering confirm password
+2026-12-27 18:53:26,804 - INFO - test_Credkart_Registration_003 - 20 - Entering confirm password
+2026-12-27 18:53:27,054 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:53:27,054 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:53:27,078 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:53:27,078 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:53:27,902 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a string at line 16 column 18. Using empty metadata
+2026-12-27 18:53:27,902 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a string at line 16 column 18. Using empty metadata
+2026-12-27 18:53:28,234 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001AE25BE5130>>
+2026-12-27 18:53:28,234 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001AE25BE5130>>
+2026-12-27 18:53:28,319 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:53:28,319 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:53:28,417 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:53:28,417 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:53:28,861 - INFO - test_Credkart_Registration_003 - 20 - click on register button
+2026-12-27 18:53:28,861 - INFO - test_Credkart_Registration_003 - 20 - click on register button
+2026-12-27 18:53:29,405 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:53:29,405 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:53:29,821 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:53:29,821 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:53:30,087 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F3D55B9480>>
+2026-12-27 18:53:30,087 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F3D55B9480>>
+2026-12-27 18:53:30,088 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:53:30,088 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:53:30,439 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000002682337AFD0>>
+2026-12-27 18:53:30,439 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000002682337AFD0>>
+2026-12-27 18:53:30,440 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:53:30,440 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:53:31,126 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:53:31,126 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:53:31,188 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:53:31,188 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:53:31,652 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:53:31,652 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:53:32,431 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:53:32,431 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:53:32,432 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:53:32,432 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:53:32,891 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:53:32,891 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:53:33,723 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is started
+2026-12-27 18:53:33,723 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is started
+2026-12-27 18:53:33,870 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:53:33,870 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:53:33,870 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:53:33,870 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:53:34,454 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:53:34,454 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:53:34,922 - INFO - test_Credkart_Registration_003 - 20 - Checking registration status
+2026-12-27 18:53:34,922 - INFO - test_Credkart_Registration_003 - 20 - Checking registration status
+2026-12-27 18:53:35,283 - INFO - test_Credkart_login_002 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_002 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x000001DD7BF1C2D0>>
+2026-12-27 18:53:35,283 - INFO - test_Credkart_login_002 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_002 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x000001DD7BF1C2D0>>
+2026-12-27 18:53:35,284 - INFO - test_Credkart_login_002 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:53:35,284 - INFO - test_Credkart_login_002 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:53:36,092 - INFO - test_Credkart_login_002 - 20 - Entering password
+2026-12-27 18:53:36,092 - INFO - test_Credkart_login_002 - 20 - Entering password
+2026-12-27 18:53:36,095 - INFO - test_Credkart_Registration_003 - 20 - registration pass
+2026-12-27 18:53:36,095 - INFO - test_Credkart_Registration_003 - 20 - registration pass
+2026-12-27 18:53:36,095 - INFO - test_Credkart_Registration_003 - 20 - Click on menu button
+2026-12-27 18:53:36,095 - INFO - test_Credkart_Registration_003 - 20 - Click on menu button
+2026-12-27 18:53:36,106 - INFO - test_Credkart_login_excel_005 - 20 - Login pass
+2026-12-27 18:53:36,106 - INFO - test_Credkart_login_excel_005 - 20 - Login pass
+2026-12-27 18:53:36,106 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:53:36,106 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:53:36,401 - INFO - test_Credkart_login_excel_005 - 20 - Click on menu button
+2026-12-27 18:53:36,401 - INFO - test_Credkart_login_excel_005 - 20 - Click on menu button
+2026-12-27 18:53:36,513 - INFO - test_Credkart_login_002 - 20 - Clinking on login button
+2026-12-27 18:53:36,513 - INFO - test_Credkart_login_002 - 20 - Clinking on login button
+2026-12-27 18:53:37,131 - INFO - test_Credkart_Registration_003 - 20 - Click on logout button
+2026-12-27 18:53:37,131 - INFO - test_Credkart_Registration_003 - 20 - Click on logout button
+2026-12-27 18:53:37,371 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:53:37,371 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:53:37,534 - INFO - test_Credkart_login_excel_005 - 20 - Click on logout button
+2026-12-27 18:53:37,534 - INFO - test_Credkart_login_excel_005 - 20 - Click on logout button
+2026-12-27 18:53:40,171 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:53:40,171 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:53:40,355 - INFO - test_Credkart_login_params_004 - 20 - Login pass
+2026-12-27 18:53:40,355 - INFO - test_Credkart_login_params_004 - 20 - Login pass
+2026-12-27 18:53:40,355 - INFO - test_Credkart_login_params_004 - 20 - Click on menu button
+2026-12-27 18:53:40,355 - INFO - test_Credkart_login_params_004 - 20 - Click on menu button
+2026-12-27 18:53:40,610 - INFO - test_Credkart_login_params_004 - 20 - Click on logout button
+2026-12-27 18:53:40,610 - INFO - test_Credkart_login_params_004 - 20 - Click on logout button
+2026-12-27 18:53:40,994 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login pass
+2026-12-27 18:53:40,994 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login pass
+2026-12-27 18:53:41,388 - INFO - test_Credkart_Registration_003 - 20 - Taking screenshot for registration pass
+2026-12-27 18:53:41,388 - INFO - test_Credkart_Registration_003 - 20 - Taking screenshot for registration pass
+2026-12-27 18:53:41,755 - INFO - test_Credkart_login_002 - 20 - Checking login status
+2026-12-27 18:53:41,755 - INFO - test_Credkart_login_002 - 20 - Checking login status
+2026-12-27 18:53:41,778 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is pass
+2026-12-27 18:53:41,778 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is pass
+2026-12-27 18:53:41,778 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is completed
+2026-12-27 18:53:41,778 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is completed
+2026-12-27 18:53:41,833 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is pass
+2026-12-27 18:53:41,833 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is pass
+2026-12-27 18:53:41,834 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:53:41,834 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:53:41,863 - INFO - test_Credkart_login_002 - 20 - Login pass
+2026-12-27 18:53:41,863 - INFO - test_Credkart_login_002 - 20 - Login pass
+2026-12-27 18:53:41,863 - INFO - test_Credkart_login_002 - 20 - Click on menu button
+2026-12-27 18:53:41,863 - INFO - test_Credkart_login_002 - 20 - Click on menu button
+2026-12-27 18:53:42,192 - INFO - test_Credkart_login_002 - 20 - Click on logout button
+2026-12-27 18:53:42,192 - INFO - test_Credkart_login_002 - 20 - Click on logout button
+2026-12-27 18:53:42,445 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:53:42,445 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:53:42,447 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:53:42,447 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:53:42,740 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:53:42,740 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:53:42,740 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:53:42,740 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:53:42,756 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001AE25BE5130>>
+2026-12-27 18:53:42,756 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001AE25BE5130>>
+2026-12-27 18:53:42,841 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:53:42,841 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:53:43,174 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:53:43,174 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:53:43,454 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:53:43,454 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:53:44,269 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is pass
+2026-12-27 18:53:44,269 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is pass
+2026-12-27 18:53:44,270 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:53:44,270 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:53:44,759 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:53:44,759 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:53:45,037 - INFO - test_Credkart_login_002 - 20 - Taking screenshot for login pass
+2026-12-27 18:53:45,037 - INFO - test_Credkart_login_002 - 20 - Taking screenshot for login pass
+2026-12-27 18:53:45,242 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is pass
+2026-12-27 18:53:45,242 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is pass
+2026-12-27 18:53:45,242 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is completed
+2026-12-27 18:53:45,242 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is completed
+2026-12-27 18:53:49,792 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:53:49,792 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:53:49,792 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:53:49,792 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:53:50,125 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:53:50,125 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:53:50,774 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001AE25BE5130>>
+2026-12-27 18:53:50,774 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001AE25BE5130>>
+2026-12-27 18:53:50,824 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:53:50,824 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:53:50,993 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:53:50,993 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:53:51,135 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:53:51,135 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:53:51,228 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:53:51,228 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:53:56,288 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:53:56,288 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:53:56,288 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:53:56,288 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:53:56,849 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:53:56,849 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:53:58,086 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001AE25BE5130>>
+2026-12-27 18:53:58,086 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001AE25BE5130>>
+2026-12-27 18:53:58,117 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:53:58,117 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:53:58,230 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:53:58,230 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:53:58,329 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:53:58,329 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:53:58,412 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:53:58,412 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:54:03,580 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:54:03,580 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:54:03,582 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:54:03,582 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:54:03,975 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:54:03,975 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:54:04,045 - INFO - test_Credkart_login_excel_005 - 20 - All testcases are passed
+2026-12-27 18:54:04,045 - INFO - test_Credkart_login_excel_005 - 20 - All testcases are passed
+2026-12-27 18:54:04,045 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login pass
+2026-12-27 18:54:04,045 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login pass
+2026-12-27 18:54:04,045 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is completed
+2026-12-27 18:54:04,045 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is completed
+2026-12-27 18:54:30,021 - INFO - test_Credkart_URL_001 - 20 - TestCase test_CredKart_URL_001 is started
+2026-12-27 18:54:30,021 - INFO - test_Credkart_URL_001 - 20 - TestCase test_CredKart_URL_001 is started
+2026-12-27 18:54:30,105 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:54:30,105 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:54:30,644 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:54:30,644 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:54:32,062 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:54:32,062 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:54:32,125 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is started
+2026-12-27 18:54:32,125 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is started
+2026-12-27 18:54:32,338 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:54:32,338 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:54:33,389 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is started
+2026-12-27 18:54:33,389 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is started
+2026-12-27 18:54:33,831 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000018C888CAFD0>>
+2026-12-27 18:54:33,831 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000018C888CAFD0>>
+2026-12-27 18:54:33,832 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:54:33,832 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:54:34,745 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is started
+2026-12-27 18:54:34,745 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is started
+2026-12-27 18:54:35,503 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000021BED5C9480>>
+2026-12-27 18:54:35,503 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000021BED5C9480>>
+2026-12-27 18:54:35,504 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:54:35,504 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:54:35,900 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:54:35,900 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:54:35,965 - INFO - test_Credkart_login_002 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_002 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x00000178A5C0C2D0>>
+2026-12-27 18:54:35,965 - INFO - test_Credkart_login_002 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_002 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x00000178A5C0C2D0>>
+2026-12-27 18:54:35,965 - INFO - test_Credkart_login_002 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:54:35,965 - INFO - test_Credkart_login_002 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:54:36,618 - INFO - test_Credkart_URL_001 - 20 - Opening Browser landing on:https://automation.credence.in
+2026-12-27 18:54:36,618 - INFO - test_Credkart_URL_001 - 20 - Opening Browser landing on:https://automation.credence.in
+2026-12-27 18:54:36,619 - INFO - test_Credkart_URL_001 - 20 - Checking page title
+2026-12-27 18:54:36,619 - INFO - test_Credkart_URL_001 - 20 - Checking page title
+2026-12-27 18:54:37,002 - INFO - test_Credkart_URL_001 - 20 - page title is correct and landed on correct url --> https://automation.credence.in
+2026-12-27 18:54:37,002 - INFO - test_Credkart_URL_001 - 20 - page title is correct and landed on correct url --> https://automation.credence.in
+2026-12-27 18:54:37,003 - INFO - test_Credkart_URL_001 - 20 - Taking screenshots
+2026-12-27 18:54:37,003 - INFO - test_Credkart_URL_001 - 20 - Taking screenshots
+2026-12-27 18:54:37,154 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x00000276FCD8B390>>
+2026-12-27 18:54:37,154 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x00000276FCD8B390>>
+2026-12-27 18:54:37,154 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:54:37,154 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:54:37,395 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001D001845130>>
+2026-12-27 18:54:37,395 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001D001845130>>
+2026-12-27 18:54:37,756 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:54:37,756 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:54:38,513 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is pass
+2026-12-27 18:54:38,513 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is pass
+2026-12-27 18:54:38,514 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is completed
+2026-12-27 18:54:38,514 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is completed
+2026-12-27 18:54:39,103 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001D001845130>>
+2026-12-27 18:54:39,103 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001D001845130>>
+2026-12-27 18:54:39,271 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:54:39,271 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:54:39,614 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:54:39,614 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:54:39,732 - INFO - test_Credkart_login_002 - 20 - Entering password
+2026-12-27 18:54:39,732 - INFO - test_Credkart_login_002 - 20 - Entering password
+2026-12-27 18:54:40,145 - INFO - test_Credkart_Registration_003 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_Registration_003 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x000001CC9E6642B0>>
+2026-12-27 18:54:40,145 - INFO - test_Credkart_Registration_003 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_Registration_003 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x000001CC9E6642B0>>
+2026-12-27 18:54:40,157 - INFO - test_Credkart_Registration_003 - 20 - Enetring name:Mark Zamora
+2026-12-27 18:54:40,157 - INFO - test_Credkart_Registration_003 - 20 - Enetring name:Mark Zamora
+2026-12-27 18:54:41,093 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:54:41,093 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:54:41,847 - INFO - test_Credkart_Registration_003 - 20 - Entering Email:richardsonkyle@example.org
+2026-12-27 18:54:41,847 - INFO - test_Credkart_Registration_003 - 20 - Entering Email:richardsonkyle@example.org
+2026-12-27 18:54:41,970 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:54:41,970 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:54:42,295 - INFO - test_Credkart_login_002 - 20 - Clinking on login button
+2026-12-27 18:54:42,295 - INFO - test_Credkart_login_002 - 20 - Clinking on login button
+2026-12-27 18:54:42,396 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000021152A495B0>>
+2026-12-27 18:54:42,396 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000021152A495B0>>
+2026-12-27 18:54:42,396 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:54:42,396 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:54:42,449 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:54:42,449 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:54:43,926 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:54:43,926 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:54:44,540 - INFO - test_Credkart_Registration_003 - 20 - Entering password
+2026-12-27 18:54:44,540 - INFO - test_Credkart_Registration_003 - 20 - Entering password
+2026-12-27 18:54:44,944 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:54:44,944 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:54:44,989 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:54:44,989 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:54:45,264 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:54:45,264 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:54:45,774 - INFO - test_Credkart_login_params_004 - 20 - Login pass
+2026-12-27 18:54:45,774 - INFO - test_Credkart_login_params_004 - 20 - Login pass
+2026-12-27 18:54:45,775 - INFO - test_Credkart_login_params_004 - 20 - Click on menu button
+2026-12-27 18:54:45,775 - INFO - test_Credkart_login_params_004 - 20 - Click on menu button
+2026-12-27 18:54:46,746 - INFO - test_Credkart_Registration_003 - 20 - Entering confirm password
+2026-12-27 18:54:46,746 - INFO - test_Credkart_Registration_003 - 20 - Entering confirm password
+2026-12-27 18:54:46,900 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:54:46,900 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:54:47,021 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:54:47,021 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:54:47,303 - INFO - test_Credkart_login_params_004 - 20 - Click on logout button
+2026-12-27 18:54:47,303 - INFO - test_Credkart_login_params_004 - 20 - Click on logout button
+2026-12-27 18:54:47,649 - INFO - test_Credkart_Registration_003 - 20 - click on register button
+2026-12-27 18:54:47,649 - INFO - test_Credkart_Registration_003 - 20 - click on register button
+2026-12-27 18:54:48,752 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:54:48,752 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:54:49,818 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:54:49,818 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:54:50,649 - INFO - test_Credkart_login_002 - 20 - Checking login status
+2026-12-27 18:54:50,649 - INFO - test_Credkart_login_002 - 20 - Checking login status
+2026-12-27 18:54:51,002 - INFO - test_Credkart_login_002 - 20 - Login pass
+2026-12-27 18:54:51,002 - INFO - test_Credkart_login_002 - 20 - Login pass
+2026-12-27 18:54:51,002 - INFO - test_Credkart_login_002 - 20 - Click on menu button
+2026-12-27 18:54:51,002 - INFO - test_Credkart_login_002 - 20 - Click on menu button
+2026-12-27 18:54:51,615 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login pass
+2026-12-27 18:54:51,615 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login pass
+2026-12-27 18:54:51,816 - INFO - test_Credkart_login_002 - 20 - Click on logout button
+2026-12-27 18:54:51,816 - INFO - test_Credkart_login_002 - 20 - Click on logout button
+2026-12-27 18:54:52,062 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is pass
+2026-12-27 18:54:52,062 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is pass
+2026-12-27 18:54:52,063 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:54:52,063 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:54:52,134 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:54:52,134 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:54:52,135 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:54:52,135 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:54:52,336 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:54:52,336 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:54:52,337 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:54:52,337 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:54:53,393 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:54:53,393 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:54:53,562 - INFO - test_Credkart_login_excel_005 - 20 - Login pass
+2026-12-27 18:54:53,562 - INFO - test_Credkart_login_excel_005 - 20 - Login pass
+2026-12-27 18:54:53,562 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:54:53,562 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:54:53,639 - INFO - test_Credkart_login_excel_005 - 20 - Click on menu button
+2026-12-27 18:54:53,639 - INFO - test_Credkart_login_excel_005 - 20 - Click on menu button
+2026-12-27 18:54:53,870 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:54:53,870 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:54:53,870 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:54:53,870 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:54:54,080 - INFO - test_Credkart_login_excel_005 - 20 - Click on logout button
+2026-12-27 18:54:54,080 - INFO - test_Credkart_login_excel_005 - 20 - Click on logout button
+2026-12-27 18:54:54,109 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:54:54,109 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:54:54,110 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:54:54,110 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:54:54,838 - INFO - test_Credkart_login_002 - 20 - Taking screenshot for login pass
+2026-12-27 18:54:54,838 - INFO - test_Credkart_login_002 - 20 - Taking screenshot for login pass
+2026-12-27 18:54:54,872 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:54:54,872 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:54:54,872 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:54:54,872 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:54:55,195 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:54:55,195 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:54:55,196 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:54:55,196 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:54:55,246 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is pass
+2026-12-27 18:54:55,246 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is pass
+2026-12-27 18:54:55,247 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is completed
+2026-12-27 18:54:55,247 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is completed
+2026-12-27 18:54:55,568 - INFO - test_Credkart_Registration_003 - 20 - Checking registration status
+2026-12-27 18:54:55,568 - INFO - test_Credkart_Registration_003 - 20 - Checking registration status
+2026-12-27 18:54:55,637 - INFO - test_Credkart_Registration_003 - 20 - registration pass
+2026-12-27 18:54:55,637 - INFO - test_Credkart_Registration_003 - 20 - registration pass
+2026-12-27 18:54:55,638 - INFO - test_Credkart_Registration_003 - 20 - Click on menu button
+2026-12-27 18:54:55,638 - INFO - test_Credkart_Registration_003 - 20 - Click on menu button
+2026-12-27 18:54:55,900 - INFO - test_Credkart_Registration_003 - 20 - Click on logout button
+2026-12-27 18:54:55,900 - INFO - test_Credkart_Registration_003 - 20 - Click on logout button
+2026-12-27 18:54:57,597 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is pass
+2026-12-27 18:54:57,597 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is pass
+2026-12-27 18:54:57,597 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:54:57,597 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:54:57,717 - INFO - test_Credkart_Registration_003 - 20 - Taking screenshot for registration pass
+2026-12-27 18:54:57,717 - INFO - test_Credkart_Registration_003 - 20 - Taking screenshot for registration pass
+2026-12-27 18:54:58,002 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is pass
+2026-12-27 18:54:58,002 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is pass
+2026-12-27 18:54:58,002 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is completed
+2026-12-27 18:54:58,002 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is completed
+2026-12-27 18:54:58,258 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001D001845130>>
+2026-12-27 18:54:58,258 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001D001845130>>
+2026-12-27 18:54:58,314 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:54:58,314 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:54:58,478 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:54:58,478 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:54:58,608 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:54:58,608 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:55:00,884 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:55:00,884 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:55:05,900 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:55:05,900 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:55:05,900 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:55:05,900 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:55:06,236 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:55:06,236 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:55:07,950 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001D001845130>>
+2026-12-27 18:55:07,950 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001D001845130>>
+2026-12-27 18:55:07,977 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:55:07,977 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:55:08,084 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:55:08,084 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:55:08,172 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:55:08,172 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:55:08,260 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:55:08,260 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:55:13,293 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:55:13,293 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:55:13,293 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:55:13,293 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:55:13,542 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:55:13,542 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:55:14,383 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001D001845130>>
+2026-12-27 18:55:14,383 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001D001845130>>
+2026-12-27 18:55:14,407 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:55:14,407 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:55:14,512 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:55:14,512 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:55:14,607 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:55:14,607 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:55:14,693 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:55:14,693 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:55:19,758 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:55:19,758 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:55:19,758 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:55:19,758 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:55:19,853 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:55:19,853 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:55:19,912 - INFO - test_Credkart_login_excel_005 - 20 - All testcases are passed
+2026-12-27 18:55:19,912 - INFO - test_Credkart_login_excel_005 - 20 - All testcases are passed
+2026-12-27 18:55:19,912 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login pass
+2026-12-27 18:55:19,912 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login pass
+2026-12-27 18:55:19,912 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is completed
+2026-12-27 18:55:19,912 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is completed
+2026-12-27 18:55:46,667 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is started
+2026-12-27 18:55:46,667 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is started
+2026-12-27 18:55:48,077 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000013FF2C51130>>
+2026-12-27 18:55:48,077 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000013FF2C51130>>
+2026-12-27 18:55:48,770 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000013FF2C51130>>
+2026-12-27 18:55:48,770 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000013FF2C51130>>
+2026-12-27 18:55:48,826 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:55:48,826 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:55:49,004 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:55:49,004 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:55:49,178 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:55:49,178 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:55:51,865 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a value at line 1 column 0. Using empty metadata
+2026-12-27 18:55:51,865 - WARNING - _process_logs - 30 - Metadata file C:\Users\Adil\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a value at line 1 column 0. Using empty metadata
+2026-12-27 18:55:52,608 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:55:52,608 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:55:54,103 - INFO - test_Credkart_login_excel_005 - 20 - Login pass
+2026-12-27 18:55:54,103 - INFO - test_Credkart_login_excel_005 - 20 - Login pass
+2026-12-27 18:55:54,103 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:55:54,103 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:55:55,996 - INFO - test_Credkart_login_excel_005 - 20 - Click on menu button
+2026-12-27 18:55:55,996 - INFO - test_Credkart_login_excel_005 - 20 - Click on menu button
+2026-12-27 18:55:58,809 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:55:58,809 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:55:59,010 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:55:59,010 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:55:59,224 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:55:59,224 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:55:59,681 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is started
+2026-12-27 18:55:59,681 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is started
+2026-12-27 18:56:00,922 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:56:00,922 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:56:02,500 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x00000217D92D95B0>>
+2026-12-27 18:56:02,500 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x00000217D92D95B0>>
+2026-12-27 18:56:02,501 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:56:02,501 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:56:03,897 - INFO - test_Credkart_URL_001 - 20 - TestCase test_CredKart_URL_001 is started
+2026-12-27 18:56:03,897 - INFO - test_Credkart_URL_001 - 20 - TestCase test_CredKart_URL_001 is started
+2026-12-27 18:56:05,733 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001767662B390>>
+2026-12-27 18:56:05,733 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001767662B390>>
+2026-12-27 18:56:05,734 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:56:05,734 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:56:05,786 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000019F2635AFD0>>
+2026-12-27 18:56:05,786 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000019F2635AFD0>>
+2026-12-27 18:56:05,786 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:56:05,786 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:56:06,400 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000021148B99480>>
+2026-12-27 18:56:06,400 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000021148B99480>>
+2026-12-27 18:56:06,401 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:56:06,401 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:56:07,086 - INFO - test_Credkart_URL_001 - 20 - Opening Browser landing on:https://automation.credence.in
+2026-12-27 18:56:07,086 - INFO - test_Credkart_URL_001 - 20 - Opening Browser landing on:https://automation.credence.in
+2026-12-27 18:56:07,087 - INFO - test_Credkart_URL_001 - 20 - Checking page title
+2026-12-27 18:56:07,087 - INFO - test_Credkart_URL_001 - 20 - Checking page title
+2026-12-27 18:56:07,349 - INFO - test_Credkart_URL_001 - 20 - page title is correct and landed on correct url --> https://automation.credence.in
+2026-12-27 18:56:07,349 - INFO - test_Credkart_URL_001 - 20 - page title is correct and landed on correct url --> https://automation.credence.in
+2026-12-27 18:56:07,350 - INFO - test_Credkart_URL_001 - 20 - Taking screenshots
+2026-12-27 18:56:07,350 - INFO - test_Credkart_URL_001 - 20 - Taking screenshots
+2026-12-27 18:56:07,933 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:56:07,933 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:56:07,942 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:56:07,942 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:56:08,127 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:56:08,127 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:56:09,117 - INFO - test_Credkart_login_excel_005 - 20 - Click on logout button
+2026-12-27 18:56:09,117 - INFO - test_Credkart_login_excel_005 - 20 - Click on logout button
+2026-12-27 18:56:09,123 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is started
+2026-12-27 18:56:09,123 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is started
+2026-12-27 18:56:09,162 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is pass
+2026-12-27 18:56:09,162 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is pass
+2026-12-27 18:56:09,162 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is completed
+2026-12-27 18:56:09,162 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is completed
+2026-12-27 18:56:09,624 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:56:09,624 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:56:10,347 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:56:10,347 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:56:10,352 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:56:10,352 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:56:10,412 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:56:10,412 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:56:10,737 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:56:10,737 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:56:13,250 - INFO - test_Credkart_login_002 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_002 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x000001AC98F1C2D0>>
+2026-12-27 18:56:13,250 - INFO - test_Credkart_login_002 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_002 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x000001AC98F1C2D0>>
+2026-12-27 18:56:13,252 - INFO - test_Credkart_login_002 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:56:13,252 - INFO - test_Credkart_login_002 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:56:13,805 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:56:13,805 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:56:13,889 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:56:13,889 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:56:14,369 - INFO - test_Credkart_Registration_003 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_Registration_003 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x00000215337F42B0>>
+2026-12-27 18:56:14,369 - INFO - test_Credkart_Registration_003 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_Registration_003 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x00000215337F42B0>>
+2026-12-27 18:56:14,432 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:56:14,432 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:56:14,602 - INFO - test_Credkart_login_002 - 20 - Entering password
+2026-12-27 18:56:14,602 - INFO - test_Credkart_login_002 - 20 - Entering password
+2026-12-27 18:56:14,605 - INFO - test_Credkart_Registration_003 - 20 - Enetring name:Brandi Strickland
+2026-12-27 18:56:14,605 - INFO - test_Credkart_Registration_003 - 20 - Enetring name:Brandi Strickland
+2026-12-27 18:56:15,953 - INFO - test_Credkart_login_002 - 20 - Clinking on login button
+2026-12-27 18:56:15,953 - INFO - test_Credkart_login_002 - 20 - Clinking on login button
+2026-12-27 18:56:16,619 - INFO - test_Credkart_Registration_003 - 20 - Entering Email:denise62@example.net
+2026-12-27 18:56:16,619 - INFO - test_Credkart_Registration_003 - 20 - Entering Email:denise62@example.net
+2026-12-27 18:56:17,822 - INFO - test_Credkart_Registration_003 - 20 - Entering password
+2026-12-27 18:56:17,822 - INFO - test_Credkart_Registration_003 - 20 - Entering password
+2026-12-27 18:56:18,516 - INFO - test_Credkart_Registration_003 - 20 - Entering confirm password
+2026-12-27 18:56:18,516 - INFO - test_Credkart_Registration_003 - 20 - Entering confirm password
+2026-12-27 18:56:18,853 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:56:18,853 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:56:18,853 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:18,853 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:18,953 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:56:18,953 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:56:18,954 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:18,954 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:19,205 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:56:19,205 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:56:19,206 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:56:19,206 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:56:19,312 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is pass
+2026-12-27 18:56:19,312 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is pass
+2026-12-27 18:56:19,319 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:56:19,319 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:56:19,320 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:56:19,320 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:56:19,312 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:56:19,312 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:56:19,501 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:56:19,501 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:56:19,502 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:19,502 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:19,505 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:56:19,505 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:56:19,538 - INFO - test_Credkart_Registration_003 - 20 - click on register button
+2026-12-27 18:56:19,538 - INFO - test_Credkart_Registration_003 - 20 - click on register button
+2026-12-27 18:56:19,660 - INFO - test_Credkart_login_params_004 - 20 - Login pass
+2026-12-27 18:56:19,660 - INFO - test_Credkart_login_params_004 - 20 - Login pass
+2026-12-27 18:56:19,661 - INFO - test_Credkart_login_params_004 - 20 - Click on menu button
+2026-12-27 18:56:19,661 - INFO - test_Credkart_login_params_004 - 20 - Click on menu button
+2026-12-27 18:56:19,758 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:56:19,758 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:56:19,758 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:56:19,758 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:56:20,083 - INFO - test_Credkart_login_params_004 - 20 - Click on logout button
+2026-12-27 18:56:20,083 - INFO - test_Credkart_login_params_004 - 20 - Click on logout button
+2026-12-27 18:56:20,517 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000013FF2C51130>>
+2026-12-27 18:56:20,517 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000013FF2C51130>>
+2026-12-27 18:56:20,593 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:56:20,593 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:56:21,158 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:56:21,158 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:56:21,404 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:56:21,404 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:56:21,538 - INFO - test_Credkart_login_002 - 20 - Checking login status
+2026-12-27 18:56:21,538 - INFO - test_Credkart_login_002 - 20 - Checking login status
+2026-12-27 18:56:21,600 - INFO - test_Credkart_login_002 - 20 - Login pass
+2026-12-27 18:56:21,600 - INFO - test_Credkart_login_002 - 20 - Login pass
+2026-12-27 18:56:21,601 - INFO - test_Credkart_login_002 - 20 - Click on menu button
+2026-12-27 18:56:21,601 - INFO - test_Credkart_login_002 - 20 - Click on menu button
+2026-12-27 18:56:21,838 - INFO - test_Credkart_login_002 - 20 - Click on logout button
+2026-12-27 18:56:21,838 - INFO - test_Credkart_login_002 - 20 - Click on logout button
+2026-12-27 18:56:22,662 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login pass
+2026-12-27 18:56:22,662 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login pass
+2026-12-27 18:56:23,498 - INFO - test_Credkart_Registration_003 - 20 - Checking registration status
+2026-12-27 18:56:23,498 - INFO - test_Credkart_Registration_003 - 20 - Checking registration status
+2026-12-27 18:56:23,540 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:56:23,540 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:56:23,605 - INFO - test_Credkart_Registration_003 - 20 - registration pass
+2026-12-27 18:56:23,605 - INFO - test_Credkart_Registration_003 - 20 - registration pass
+2026-12-27 18:56:23,605 - INFO - test_Credkart_Registration_003 - 20 - Click on menu button
+2026-12-27 18:56:23,605 - INFO - test_Credkart_Registration_003 - 20 - Click on menu button
+2026-12-27 18:56:23,714 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is pass
+2026-12-27 18:56:23,714 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is pass
+2026-12-27 18:56:23,714 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:56:23,714 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:56:23,853 - INFO - test_Credkart_Registration_003 - 20 - Click on logout button
+2026-12-27 18:56:23,853 - INFO - test_Credkart_Registration_003 - 20 - Click on logout button
+2026-12-27 18:56:24,297 - INFO - test_Credkart_login_002 - 20 - Taking screenshot for login pass
+2026-12-27 18:56:24,297 - INFO - test_Credkart_login_002 - 20 - Taking screenshot for login pass
+2026-12-27 18:56:25,389 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is pass
+2026-12-27 18:56:25,389 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is pass
+2026-12-27 18:56:25,390 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is completed
+2026-12-27 18:56:25,390 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is completed
+2026-12-27 18:56:25,706 - INFO - test_Credkart_Registration_003 - 20 - Taking screenshot for registration pass
+2026-12-27 18:56:25,706 - INFO - test_Credkart_Registration_003 - 20 - Taking screenshot for registration pass
+2026-12-27 18:56:26,740 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is pass
+2026-12-27 18:56:26,740 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is pass
+2026-12-27 18:56:26,741 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is completed
+2026-12-27 18:56:26,741 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is completed
+2026-12-27 18:56:28,578 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:56:28,578 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:56:28,578 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:28,578 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:28,926 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:56:28,926 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:56:30,885 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000013FF2C51130>>
+2026-12-27 18:56:30,885 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000013FF2C51130>>
+2026-12-27 18:56:30,927 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:56:30,927 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:56:31,038 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:56:31,038 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:56:31,134 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:56:31,134 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:56:33,480 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:56:33,480 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:56:38,533 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:56:38,533 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:56:38,533 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:38,533 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:38,807 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:56:38,807 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:56:40,667 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000013FF2C51130>>
+2026-12-27 18:56:40,667 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x0000013FF2C51130>>
+2026-12-27 18:56:40,693 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:56:40,693 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:56:40,799 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:56:40,799 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:56:41,365 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:56:41,365 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:56:41,483 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:56:41,483 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:56:49,736 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:56:49,736 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:56:49,736 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:49,736 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:56:50,026 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:56:50,026 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:56:50,082 - INFO - test_Credkart_login_excel_005 - 20 - All testcases are passed
+2026-12-27 18:56:50,082 - INFO - test_Credkart_login_excel_005 - 20 - All testcases are passed
+2026-12-27 18:56:50,082 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login pass
+2026-12-27 18:56:50,082 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login pass
+2026-12-27 18:56:50,082 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is completed
+2026-12-27 18:56:50,082 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is completed
+2026-12-27 18:58:24,304 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:58:24,304 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:58:26,072 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x00000240921E9480>>
+2026-12-27 18:58:26,072 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x00000240921E9480>>
+2026-12-27 18:58:26,073 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:58:26,073 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:58:26,314 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:58:26,314 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:58:26,422 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:58:26,422 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:58:26,536 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:58:26,536 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:58:32,565 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:58:32,565 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:58:32,566 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:58:32,566 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:58:32,868 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:58:32,868 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:58:32,869 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:58:32,869 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:58:33,799 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:58:33,799 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:58:34,886 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is started
+2026-12-27 18:58:34,886 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is started
+2026-12-27 18:58:36,409 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001B20983AFD0>>
+2026-12-27 18:58:36,409 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001B20983AFD0>>
+2026-12-27 18:58:36,409 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:58:36,409 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:58:36,940 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:58:36,940 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:58:36,988 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:58:36,988 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:58:37,401 - INFO - test_Credkart_Registration_003 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_Registration_003 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x0000020CE09C42B0>>
+2026-12-27 18:58:37,401 - INFO - test_Credkart_Registration_003 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_Registration_003 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x0000020CE09C42B0>>
+2026-12-27 18:58:37,407 - INFO - test_Credkart_Registration_003 - 20 - Enetring name:Jamie Johnson
+2026-12-27 18:58:37,407 - INFO - test_Credkart_Registration_003 - 20 - Enetring name:Jamie Johnson
+2026-12-27 18:58:37,944 - INFO - test_Credkart_URL_001 - 20 - TestCase test_CredKart_URL_001 is started
+2026-12-27 18:58:37,944 - INFO - test_Credkart_URL_001 - 20 - TestCase test_CredKart_URL_001 is started
+2026-12-27 18:58:38,258 - INFO - test_Credkart_Registration_003 - 20 - Entering Email:kylie33@example.org
+2026-12-27 18:58:38,258 - INFO - test_Credkart_Registration_003 - 20 - Entering Email:kylie33@example.org
+2026-12-27 18:58:38,505 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:58:38,505 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:58:39,158 - INFO - test_Credkart_Registration_003 - 20 - Entering password
+2026-12-27 18:58:39,158 - INFO - test_Credkart_Registration_003 - 20 - Entering password
+2026-12-27 18:58:39,349 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001DEE69FB390>>
+2026-12-27 18:58:39,349 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001DEE69FB390>>
+2026-12-27 18:58:39,350 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:58:39,350 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:58:39,870 - INFO - test_Credkart_Registration_003 - 20 - Entering confirm password
+2026-12-27 18:58:39,870 - INFO - test_Credkart_Registration_003 - 20 - Entering confirm password
+2026-12-27 18:58:40,060 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:58:40,060 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:58:40,163 - INFO - test_Credkart_Registration_003 - 20 - click on register button
+2026-12-27 18:58:40,163 - INFO - test_Credkart_Registration_003 - 20 - click on register button
+2026-12-27 18:58:40,256 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:58:40,256 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:58:40,509 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:58:40,509 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:58:42,871 - INFO - test_Credkart_URL_001 - 20 - Opening Browser landing on:https://automation.credence.in
+2026-12-27 18:58:42,871 - INFO - test_Credkart_URL_001 - 20 - Opening Browser landing on:https://automation.credence.in
+2026-12-27 18:58:42,871 - INFO - test_Credkart_URL_001 - 20 - Checking page title
+2026-12-27 18:58:42,871 - INFO - test_Credkart_URL_001 - 20 - Checking page title
+2026-12-27 18:58:42,887 - INFO - test_Credkart_URL_001 - 20 - page title is correct and landed on correct url --> https://automation.credence.in
+2026-12-27 18:58:42,887 - INFO - test_Credkart_URL_001 - 20 - page title is correct and landed on correct url --> https://automation.credence.in
+2026-12-27 18:58:42,887 - INFO - test_Credkart_URL_001 - 20 - Taking screenshots
+2026-12-27 18:58:42,887 - INFO - test_Credkart_URL_001 - 20 - Taking screenshots
+2026-12-27 18:58:43,025 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is pass
+2026-12-27 18:58:43,025 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is pass
+2026-12-27 18:58:43,025 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is completed
+2026-12-27 18:58:43,025 - INFO - test_Credkart_URL_001 - 20 - TestCase test_Credkart_URL_001 is completed
+2026-12-27 18:58:44,281 - INFO - test_Credkart_Registration_003 - 20 - Checking registration status
+2026-12-27 18:58:44,281 - INFO - test_Credkart_Registration_003 - 20 - Checking registration status
+2026-12-27 18:58:44,501 - INFO - test_Credkart_Registration_003 - 20 - registration pass
+2026-12-27 18:58:44,501 - INFO - test_Credkart_Registration_003 - 20 - registration pass
+2026-12-27 18:58:44,502 - INFO - test_Credkart_Registration_003 - 20 - Click on menu button
+2026-12-27 18:58:44,502 - INFO - test_Credkart_Registration_003 - 20 - Click on menu button
+2026-12-27 18:58:44,880 - INFO - test_Credkart_Registration_003 - 20 - Click on logout button
+2026-12-27 18:58:44,880 - INFO - test_Credkart_Registration_003 - 20 - Click on logout button
+2026-12-27 18:58:44,882 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is started
+2026-12-27 18:58:44,882 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is started
+2026-12-27 18:58:45,028 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:58:45,028 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:58:45,175 - INFO - test_Credkart_login_params_004 - 20 - Login pass
+2026-12-27 18:58:45,175 - INFO - test_Credkart_login_params_004 - 20 - Login pass
+2026-12-27 18:58:45,175 - INFO - test_Credkart_login_params_004 - 20 - Click on menu button
+2026-12-27 18:58:45,175 - INFO - test_Credkart_login_params_004 - 20 - Click on menu button
+2026-12-27 18:58:45,437 - INFO - test_Credkart_login_params_004 - 20 - Click on logout button
+2026-12-27 18:58:45,437 - INFO - test_Credkart_login_params_004 - 20 - Click on logout button
+2026-12-27 18:58:47,094 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:58:47,094 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:58:47,094 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:58:47,094 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:58:47,386 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:58:47,386 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:58:47,387 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:58:47,387 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:58:47,464 - INFO - test_Credkart_Registration_003 - 20 - Taking screenshot for registration pass
+2026-12-27 18:58:47,464 - INFO - test_Credkart_Registration_003 - 20 - Taking screenshot for registration pass
+2026-12-27 18:58:47,599 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is pass
+2026-12-27 18:58:47,599 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is pass
+2026-12-27 18:58:47,599 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is completed
+2026-12-27 18:58:47,599 - INFO - test_Credkart_Registration_003 - 20 - TestCase test_Credkart_Registration_003 is completed
+2026-12-27 18:58:47,650 - INFO - test_Credkart_login_002 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_002 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x0000024CD747C2D0>>
+2026-12-27 18:58:47,650 - INFO - test_Credkart_login_002 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_002 of <testCases.test_CredKart_User_Profile_001.Test001 object at 0x0000024CD747C2D0>>
+2026-12-27 18:58:47,651 - INFO - test_Credkart_login_002 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:58:47,651 - INFO - test_Credkart_login_002 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:58:48,014 - INFO - test_Credkart_login_002 - 20 - Entering password
+2026-12-27 18:58:48,014 - INFO - test_Credkart_login_002 - 20 - Entering password
+2026-12-27 18:58:48,165 - INFO - test_Credkart_login_002 - 20 - Clinking on login button
+2026-12-27 18:58:48,165 - INFO - test_Credkart_login_002 - 20 - Clinking on login button
+2026-12-27 18:58:48,352 - INFO - test_Credkart_login_002 - 20 - Checking login status
+2026-12-27 18:58:48,352 - INFO - test_Credkart_login_002 - 20 - Checking login status
+2026-12-27 18:58:49,587 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:58:49,587 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is started
+2026-12-27 18:58:49,738 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login pass
+2026-12-27 18:58:49,738 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login pass
+2026-12-27 18:58:49,859 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is pass
+2026-12-27 18:58:49,859 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is pass
+2026-12-27 18:58:49,859 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:58:49,859 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:58:51,997 - INFO - test_Credkart_login_002 - 20 - Login pass
+2026-12-27 18:58:51,997 - INFO - test_Credkart_login_002 - 20 - Login pass
+2026-12-27 18:58:51,997 - INFO - test_Credkart_login_002 - 20 - Click on menu button
+2026-12-27 18:58:51,997 - INFO - test_Credkart_login_002 - 20 - Click on menu button
+2026-12-27 18:58:52,103 - INFO - test_Credkart_login_002 - 20 - Click on logout button
+2026-12-27 18:58:52,103 - INFO - test_Credkart_login_002 - 20 - Click on logout button
+2026-12-27 18:58:52,332 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001C3BA5E95B0>>
+2026-12-27 18:58:52,332 - INFO - test_Credkart_login_params_004 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_params_004 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001C3BA5E95B0>>
+2026-12-27 18:58:52,332 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:58:52,332 - INFO - test_Credkart_login_params_004 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:58:52,584 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:58:52,584 - INFO - test_Credkart_login_params_004 - 20 - Entering password
+2026-12-27 18:58:52,722 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:58:52,722 - INFO - test_Credkart_login_params_004 - 20 - Clinking on login button
+2026-12-27 18:58:52,884 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:58:52,884 - INFO - test_Credkart_login_params_004 - 20 - Checking login status
+2026-12-27 18:58:53,817 - INFO - test_Credkart_login_002 - 20 - Taking screenshot for login pass
+2026-12-27 18:58:53,817 - INFO - test_Credkart_login_002 - 20 - Taking screenshot for login pass
+2026-12-27 18:58:53,931 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is pass
+2026-12-27 18:58:53,931 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is pass
+2026-12-27 18:58:53,932 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is completed
+2026-12-27 18:58:53,932 - INFO - test_Credkart_login_002 - 20 - TestCase test_Credkart_login_002 is completed
+2026-12-27 18:58:54,951 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is started
+2026-12-27 18:58:54,951 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is started
+2026-12-27 18:58:56,871 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F562B65130>>
+2026-12-27 18:58:56,871 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F562B65130>>
+2026-12-27 18:58:57,919 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:58:57,919 - INFO - test_Credkart_login_params_004 - 20 - Login fail
+2026-12-27 18:58:57,920 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:58:57,920 - INFO - test_Credkart_login_params_004 - 20 - Taking screenshot for login fail
+2026-12-27 18:58:58,077 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:58:58,077 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is fail
+2026-12-27 18:58:58,078 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:58:58,078 - INFO - test_Credkart_login_params_004 - 20 - TestCase test_Credkart_login_params_004 is completed
+2026-12-27 18:58:58,519 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F562B65130>>
+2026-12-27 18:58:58,519 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F562B65130>>
+2026-12-27 18:58:58,554 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:58:58,554 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:58:58,694 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:58:58,694 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:58:58,789 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:58:58,789 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:59:13,708 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:59:13,708 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:59:13,743 - INFO - test_Credkart_login_excel_005 - 20 - Login pass
+2026-12-27 18:59:13,743 - INFO - test_Credkart_login_excel_005 - 20 - Login pass
+2026-12-27 18:59:13,743 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:59:13,743 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:59:13,771 - INFO - test_Credkart_login_excel_005 - 20 - Click on menu button
+2026-12-27 18:59:13,771 - INFO - test_Credkart_login_excel_005 - 20 - Click on menu button
+2026-12-27 18:59:13,856 - INFO - test_Credkart_login_excel_005 - 20 - Click on logout button
+2026-12-27 18:59:13,856 - INFO - test_Credkart_login_excel_005 - 20 - Click on logout button
+2026-12-27 18:59:16,006 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is pass
+2026-12-27 18:59:16,006 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is pass
+2026-12-27 18:59:16,006 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:59:16,006 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:59:16,641 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F562B65130>>
+2026-12-27 18:59:16,641 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F562B65130>>
+2026-12-27 18:59:16,670 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:59:16,670 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:59:16,770 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:59:16,770 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:59:16,854 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:59:16,854 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:59:17,893 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:59:17,893 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:59:22,901 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:59:22,901 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:59:22,901 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:59:22,901 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:59:23,218 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:59:23,218 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:59:23,870 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F562B65130>>
+2026-12-27 18:59:23,870 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F562B65130>>
+2026-12-27 18:59:23,898 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:59:23,898 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_5005@credence.in
+2026-12-27 18:59:23,998 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:59:23,998 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:59:24,076 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:59:24,076 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:59:25,569 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:59:25,569 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:59:30,598 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:59:30,598 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:59:30,599 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:59:30,599 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:59:30,903 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:59:30,903 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:59:31,444 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F562B65130>>
+2026-12-27 18:59:31,444 - INFO - test_Credkart_login_excel_005 - 20 - Opening Browser landing on:<bound method Test001.test_Credkart_login_excel_005 of <testCases.test_CredKart_User_Profile_002.Test001 object at 0x000001F562B65130>>
+2026-12-27 18:59:31,473 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:59:31,473 - INFO - test_Credkart_login_excel_005 - 20 - Entering email:CredenceTest_50051@credence.in
+2026-12-27 18:59:31,568 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:59:31,568 - INFO - test_Credkart_login_excel_005 - 20 - Entering password
+2026-12-27 18:59:31,649 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:59:31,649 - INFO - test_Credkart_login_excel_005 - 20 - Clinking on login button
+2026-12-27 18:59:31,731 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:59:31,731 - INFO - test_Credkart_login_excel_005 - 20 - Checking login status
+2026-12-27 18:59:36,798 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:59:36,798 - INFO - test_Credkart_login_excel_005 - 20 - Login fail
+2026-12-27 18:59:36,799 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:59:36,799 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login fail
+2026-12-27 18:59:37,016 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:59:37,016 - INFO - test_Credkart_login_excel_005 - 20 - writing data into excel  file
+2026-12-27 18:59:37,113 - INFO - test_Credkart_login_excel_005 - 20 - All testcases are passed
+2026-12-27 18:59:37,113 - INFO - test_Credkart_login_excel_005 - 20 - All testcases are passed
+2026-12-27 18:59:37,114 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login pass
+2026-12-27 18:59:37,114 - INFO - test_Credkart_login_excel_005 - 20 - Taking screenshot for login pass
+2026-12-27 18:59:37,114 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is completed
+2026-12-27 18:59:37,114 - INFO - test_Credkart_login_excel_005 - 20 - TestCase test_Credkart_login_excel_005 is completed
